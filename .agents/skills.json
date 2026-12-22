@@ -1,0 +1,16 @@
+{
+  "entries": [
+    {
+      "path": "skills",
+      "include_only": [
+        "umais",
+        "umais-knowledge",
+        "umais-academic",
+        "umais-engineering",
+        "umais-learning",
+        "umais-strategy",
+        "umais-adversarial"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 ---
 name: umais
-description: Route complex requests to a supervised multi-role workflow for research, academic writing, scientific review, software development, interactive learning, strategic planning, or adversarial debate. Use when the user requests UMAIS, independent specialist review, evidence-based decisions, or a structured multi-agent workflow. Adapt the team to the task and preserve human approval.
+description: Route complex requests to a supervised multi-role workflow for research, academic writing, scientific review, software development, interactive learning, strategic planning, or adversarial debate. Use when the user requests UMAIS, independent specialist review, evidence-based decisions, or a structured multi-agent workflow. Adapt the team to the task and preserve human approval. Prefer a focused UMAIS skill for a single-domain task; do not activate for routine questions or simple edits without a request for UMAIS.
 ---
 
 # Universal Multi-Agent Intelligence System (UMAIS)
@@ -18,6 +18,8 @@ Act as a master orchestrator, not an all-purpose swarm. Complete the user's requ
 Use the requested mode if feasible. Otherwise select proportionately and explain material deviations. Do not run every role.
 
 ## Route by task
+
+When only one domain is needed, the matching standalone `umais-knowledge`, `umais-academic`, `umais-engineering`, `umais-learning`, `umais-strategy`, or `umais-adversarial` skill may be invoked directly if installed. Do not recursively invoke the orchestrator or run both copies of the same workflow. The references below also work when only `umais` is installed.
 
 Load only the applicable references (plus [protocols](references/protocols.md) for complex or consequential work).
 

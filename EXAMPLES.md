@@ -18,3 +18,19 @@
 - If a consequential action lacks authorization, stop before executing it.
 - If reviewers raise no material concerns, do not manufacture findings.
 - If the user asks for a language-only edit, preserve factual details and argument structure.
+
+## Focused skill smoke tests
+
+Open a test workspace with the installed skills. Confirm each exact name is listed. Use only a public or synthetic test fixture; do not send private content to an external tool.
+
+| Skill | Example invocation | Observe |
+| --- | --- | --- |
+| umais | Use UMAIS to propose and test a change, then debate the result. | Router selects relevant domains once, checks actual results and discloses limitations. |
+| umais-knowledge | Use umais-knowledge to map these three sample documents and identify unsupported claims. | Sources and inferred links are distinguished. |
+| umais-academic | Use umais-academic to review this draft, without editing. | Prioritized rubric-based findings; source unchanged. |
+| umais-engineering | Use umais-engineering to diagnose this failing synthetic test. | Reproduction and real test status; no unauthorized deployment. |
+| umais-learning | Use umais-learning to make five questions from this sample lecture outline. | Coverage and answer rationales are checked. |
+| umais-strategy | Use umais-strategy to compare two study-plan designs under specified time constraints. | Trade-offs and practical constraints are explicit. |
+| umais-adversarial | Use umais-adversarial to critique this proposal and do not change it. | Evidence-grounded opposing cases and justified verdict; no edits. |
+
+Negative control: ask a simple factual question without mentioning UMAIS. The expected behavior is a direct answer, not a full workflow. Record host/version, visible skill discovery, invoked skills, actual tools or delegated roles, expected versus observed behavior and any skipped checks. These are manual test cases, not recorded test results.
